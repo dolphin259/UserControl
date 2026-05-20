@@ -1,0 +1,37 @@
+C:\Users\cuong\source\repos\UserControl\UserControl\bin\Debug\UserControlApp.exe.config
+C:\Users\cuong\source\repos\UserControl\UserControl\bin\Debug\UserControlApp.exe
+C:\Users\cuong\source\repos\UserControl\UserControl\bin\Debug\UserControlApp.pdb
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.csproj.AssemblyReference.cache
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.Form1.resources
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.PieChartControl.resources
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.Properties.Resources.resources
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.Update.resources
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.csproj.GenerateResource.cache
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.csproj.CoreCompileInputs.cache
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.exe
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControlApp.pdb
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\bin\Debug\UserControlApp.exe.config
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\bin\Debug\UserControlApp.exe
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\bin\Debug\UserControlApp.pdb
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.csproj.AssemblyReference.cache
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.exe.config
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.Form1.resources
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.Properties.Resources.resources
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.Update.resources
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.csproj.GenerateResource.cache
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.exe
+C:\Users\ACER\Downloads\UserControl (1)\UserControl\UserControl\obj\Debug\UserControlApp.pdb
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.csproj.AssemblyReference.cache
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.StockChart.resources
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.PieLegend.resources
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.Properties.Resources.resources
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.Update.resources
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.csproj.GenerateResource.cache
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\bin\Debug\UserControlApp.exe.config
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\bin\Debug\UserControlApp.exe
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\bin\Debug\UserControlApp.pdb
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.exe
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.pdb
+C:\Users\ACER\Downloads\UserControl\UserControl\UserControl\obj\Debug\UserControlApp.exe.config

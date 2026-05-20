@@ -1,0 +1,9 @@
+C:\Users\cuong\source\repos\UserControl\UserControl\bin\Debug\UserControl.exe.config
+C:\Users\cuong\source\repos\UserControl\UserControl\bin\Debug\UserControl.exe
+C:\Users\cuong\source\repos\UserControl\UserControl\bin\Debug\UserControl.pdb
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControl.csproj.AssemblyReference.cache
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControl.Properties.Resources.resources
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControl.csproj.GenerateResource.cache
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControl.csproj.CoreCompileInputs.cache
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControl.exe
+C:\Users\cuong\source\repos\UserControl\UserControl\obj\Debug\UserControl.pdb
